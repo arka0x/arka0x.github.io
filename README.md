@@ -7,7 +7,7 @@
 
 ## About
 
-I work at the intersection of IT, telecom, cloud infrastructure, and systems architecture. A CKA-certified engineer with over five years of experience in systems integration and technical delivery, I've worked on mission-critical infrastructure involving Nokia and T-Mobile USA, translating complex engineering requirements into working solutions.
+I work at the intersection of IT, telecom, cloud infrastructure, and systems architecture. A CKA-certified engineer with over five years of experience in systems integration and technical delivery, I've worked on mission-critical infrastructure involving top OEMs and CSPs in TMT (Technology, Media & Telecom) industry, translating complex engineering requirements into working solutions.
 
 My interests extend well beyond the terminal. I'm fascinated by technology, business, geopolitics, history, philosophy, economics, and the strange business of being human.
 
